@@ -1,0 +1,87 @@
+@layer kigwa {
+  .kg-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--kg-space-2);
+    border: var(--kg-border-width) solid transparent;
+    border-radius: var(--kg-radius-md);
+    font-family: var(--kg-font-family);
+    font-weight: var(--kg-font-weight-medium);
+    line-height: 1.25;
+    cursor: pointer;
+    transition: background-color var(--kg-duration-fast);
+  }
+  .kg-button:focus-visible {
+    outline: 2px solid var(--kg-color-focus-ring);
+    outline-offset: 2px;
+  }
+  .kg-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .kg-button--xs {
+    padding: var(--kg-space-1) var(--kg-space-2);
+    font-size: 0.75rem;
+  }
+  .kg-button--sm {
+    padding: var(--kg-space-1) var(--kg-space-3);
+    font-size: var(--kg-font-size-sm);
+  }
+  .kg-button--md {
+    padding: var(--kg-space-2) var(--kg-space-4);
+    font-size: var(--kg-font-size-md);
+  }
+  .kg-button--lg {
+    padding: var(--kg-space-3) var(--kg-space-4);
+    font-size: var(--kg-font-size-lg);
+  }
+  .kg-button--full {
+    width: 100%;
+  }
+
+  .kg-button--primary {
+    background: var(--kg-color-primary);
+    color: var(--kg-color-on-primary);
+  }
+  .kg-button--primary:hover:not(:disabled) {
+    background: var(--kg-color-primary-hover);
+  }
+  .kg-button--secondary {
+    background: var(--kg-color-secondary);
+    color: var(--kg-color-on-secondary);
+  }
+  .kg-button--secondary:hover:not(:disabled) {
+    background: var(--kg-color-secondary-hover);
+  }
+  .kg-button--danger {
+    background: var(--kg-color-danger);
+    color: var(--kg-color-on-danger);
+  }
+  .kg-button--danger:hover:not(:disabled) {
+    background: var(--kg-color-danger-hover);
+  }
+  .kg-button--outline {
+    background: transparent;
+    border-color: var(--kg-color-border);
+    color: var(--kg-color-text);
+  }
+  .kg-button--ghost {
+    background: transparent;
+    color: var(--kg-color-text);
+  }
+  .kg-button--outline:hover:not(:disabled),
+  .kg-button--ghost:hover:not(:disabled) {
+    background: var(--kg-color-surface);
+  }
+  .kg-button--soft {
+    background: var(--kg-color-primary-soft);
+    color: var(--kg-color-text);
+  }
+  .kg-button--link {
+    background: transparent;
+    color: var(--kg-color-primary);
+    text-decoration: underline;
+  }
+}

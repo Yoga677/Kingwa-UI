@@ -1,0 +1,6 @@
+@layer kigwa {
+  [data-kg-theme='rose'] {
+    --kg-color-primary: light-dark(#e11d48, #fb7185);
+    --kg-color-secondary: light-dark(#c2410c, #fb923c);
+  }
+}

@@ -1,0 +1,6 @@
+@layer kigwa {
+  [data-kg-theme='ocean'] {
+    --kg-color-primary: light-dark(#0369a1, #38bdf8);
+    --kg-color-secondary: light-dark(#0f766e, #2dd4bf);
+  }
+}

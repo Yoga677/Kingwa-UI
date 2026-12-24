@@ -1,0 +1,6 @@
+@layer kigwa {
+  [data-kg-theme='violet'] {
+    --kg-color-primary: light-dark(#7c3aed, #a78bfa);
+    --kg-color-secondary: light-dark(#a21caf, #e879f9);
+  }
+}

@@ -1,0 +1,6 @@
+@layer kigwa {
+  [data-kg-theme='emerald'] {
+    --kg-color-primary: light-dark(#047857, #34d399);
+    --kg-color-secondary: light-dark(#0e7490, #22d3ee);
+  }
+}

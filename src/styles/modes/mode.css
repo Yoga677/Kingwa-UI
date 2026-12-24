@@ -1,0 +1,11 @@
+@layer kigwa {
+  [data-kg-mode='light'] {
+    color-scheme: light;
+  }
+  [data-kg-mode='dark'] {
+    color-scheme: dark;
+  }
+  [data-kg-mode='system'] {
+    color-scheme: light dark;
+  }
+}
