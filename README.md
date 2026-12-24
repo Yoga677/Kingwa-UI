@@ -56,3 +56,7 @@ Use your own brand colors:
 Pick dark enough colors for white text, or set `--kg-brand-primary-foreground`.
 
 Browser support: Chrome/Edge 123+, Firefox 120+, Safari 17.5+.
+
+## Pull Request Workflow
+
+This section verifies the feature branch and pull request workflow.
