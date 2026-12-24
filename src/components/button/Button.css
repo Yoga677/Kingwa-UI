@@ -7,7 +7,7 @@
     border: var(--kg-border-width) solid transparent;
     border-radius: var(--kg-radius-md);
     font-family: var(--kg-font-family);
-    font-weight: var(--kg-font-weight-medium);
+    font-weight: var(--kg-font-weight-control);
     line-height: 1.25;
     cursor: pointer;
     transition: background-color var(--kg-duration-fast);
@@ -23,7 +23,7 @@
 
   .kg-button--xs {
     padding: var(--kg-space-1) var(--kg-space-2);
-    font-size: 0.75rem;
+    font-size: var(--kg-font-size-xs);
   }
   .kg-button--sm {
     padding: var(--kg-space-1) var(--kg-space-3);
@@ -43,21 +43,21 @@
 
   .kg-button--primary {
     background: var(--kg-color-primary);
-    color: var(--kg-color-on-primary);
+    color: var(--kg-color-primary-foreground);
   }
   .kg-button--primary:hover:not(:disabled) {
     background: var(--kg-color-primary-hover);
   }
   .kg-button--secondary {
     background: var(--kg-color-secondary);
-    color: var(--kg-color-on-secondary);
+    color: var(--kg-color-secondary-foreground);
   }
   .kg-button--secondary:hover:not(:disabled) {
     background: var(--kg-color-secondary-hover);
   }
   .kg-button--danger {
     background: var(--kg-color-danger);
-    color: var(--kg-color-on-danger);
+    color: var(--kg-color-danger-foreground);
   }
   .kg-button--danger:hover:not(:disabled) {
     background: var(--kg-color-danger-hover);
@@ -65,19 +65,19 @@
   .kg-button--outline {
     background: transparent;
     border-color: var(--kg-color-border);
-    color: var(--kg-color-text);
+    color: var(--kg-color-text-primary);
   }
   .kg-button--ghost {
     background: transparent;
-    color: var(--kg-color-text);
+    color: var(--kg-color-text-primary);
   }
   .kg-button--outline:hover:not(:disabled),
   .kg-button--ghost:hover:not(:disabled) {
-    background: var(--kg-color-surface);
+    background: var(--kg-color-background-subtle);
   }
   .kg-button--soft {
-    background: var(--kg-color-primary-soft);
-    color: var(--kg-color-text);
+    background: var(--kg-color-primary-subtle);
+    color: var(--kg-color-primary-subtle-foreground);
   }
   .kg-button--link {
     background: transparent;

@@ -1,6 +1,36 @@
 @layer kigwa {
   [data-kg-theme='emerald'] {
-    --kg-color-primary: light-dark(#047857, #34d399);
-    --kg-color-secondary: light-dark(#0e7490, #22d3ee);
+    --kg-theme-primary-50: var(--kg-primitive-color-emerald-50);
+    --kg-theme-primary-100: var(--kg-primitive-color-emerald-100);
+    --kg-theme-primary-200: var(--kg-primitive-color-emerald-200);
+    --kg-theme-primary-300: var(--kg-primitive-color-emerald-300);
+    --kg-theme-primary-400: var(--kg-primitive-color-emerald-400);
+    --kg-theme-primary-500: var(--kg-primitive-color-emerald-500);
+    --kg-theme-primary-600: var(--kg-primitive-color-emerald-600);
+    --kg-theme-primary-700: var(--kg-primitive-color-emerald-700);
+    --kg-theme-primary-800: var(--kg-primitive-color-emerald-800);
+    --kg-theme-primary-900: var(--kg-primitive-color-emerald-900);
+    --kg-theme-primary-950: var(--kg-primitive-color-emerald-950);
+    --kg-theme-primary-solid: var(--kg-theme-primary-700);
+    --kg-theme-primary-solid-hover: var(--kg-theme-primary-800);
+    --kg-theme-primary-solid-active: var(--kg-theme-primary-900);
+    --kg-theme-primary-foreground-light: var(--kg-primitive-color-white);
+    --kg-theme-primary-foreground-dark: var(--kg-primitive-color-slate-950);
+    --kg-theme-secondary-50: var(--kg-primitive-color-teal-50);
+    --kg-theme-secondary-100: var(--kg-primitive-color-teal-100);
+    --kg-theme-secondary-200: var(--kg-primitive-color-teal-200);
+    --kg-theme-secondary-300: var(--kg-primitive-color-teal-300);
+    --kg-theme-secondary-400: var(--kg-primitive-color-teal-400);
+    --kg-theme-secondary-500: var(--kg-primitive-color-teal-500);
+    --kg-theme-secondary-600: var(--kg-primitive-color-teal-600);
+    --kg-theme-secondary-700: var(--kg-primitive-color-teal-700);
+    --kg-theme-secondary-800: var(--kg-primitive-color-teal-800);
+    --kg-theme-secondary-900: var(--kg-primitive-color-teal-900);
+    --kg-theme-secondary-950: var(--kg-primitive-color-teal-950);
+    --kg-theme-secondary-solid: var(--kg-theme-secondary-700);
+    --kg-theme-secondary-solid-hover: var(--kg-theme-secondary-800);
+    --kg-theme-secondary-solid-active: var(--kg-theme-secondary-900);
+    --kg-theme-secondary-foreground-light: var(--kg-primitive-color-white);
+    --kg-theme-secondary-foreground-dark: var(--kg-primitive-color-slate-950);
   }
 }

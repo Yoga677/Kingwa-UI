@@ -1,6 +1,36 @@
 @layer kigwa {
   [data-kg-theme='rose'] {
-    --kg-color-primary: light-dark(#e11d48, #fb7185);
-    --kg-color-secondary: light-dark(#c2410c, #fb923c);
+    --kg-theme-primary-50: var(--kg-primitive-color-rose-50);
+    --kg-theme-primary-100: var(--kg-primitive-color-rose-100);
+    --kg-theme-primary-200: var(--kg-primitive-color-rose-200);
+    --kg-theme-primary-300: var(--kg-primitive-color-rose-300);
+    --kg-theme-primary-400: var(--kg-primitive-color-rose-400);
+    --kg-theme-primary-500: var(--kg-primitive-color-rose-500);
+    --kg-theme-primary-600: var(--kg-primitive-color-rose-600);
+    --kg-theme-primary-700: var(--kg-primitive-color-rose-700);
+    --kg-theme-primary-800: var(--kg-primitive-color-rose-800);
+    --kg-theme-primary-900: var(--kg-primitive-color-rose-900);
+    --kg-theme-primary-950: var(--kg-primitive-color-rose-950);
+    --kg-theme-primary-solid: var(--kg-theme-primary-600);
+    --kg-theme-primary-solid-hover: var(--kg-theme-primary-700);
+    --kg-theme-primary-solid-active: var(--kg-theme-primary-800);
+    --kg-theme-primary-foreground-light: var(--kg-primitive-color-white);
+    --kg-theme-primary-foreground-dark: var(--kg-primitive-color-slate-950);
+    --kg-theme-secondary-50: var(--kg-primitive-color-pink-50);
+    --kg-theme-secondary-100: var(--kg-primitive-color-pink-100);
+    --kg-theme-secondary-200: var(--kg-primitive-color-pink-200);
+    --kg-theme-secondary-300: var(--kg-primitive-color-pink-300);
+    --kg-theme-secondary-400: var(--kg-primitive-color-pink-400);
+    --kg-theme-secondary-500: var(--kg-primitive-color-pink-500);
+    --kg-theme-secondary-600: var(--kg-primitive-color-pink-600);
+    --kg-theme-secondary-700: var(--kg-primitive-color-pink-700);
+    --kg-theme-secondary-800: var(--kg-primitive-color-pink-800);
+    --kg-theme-secondary-900: var(--kg-primitive-color-pink-900);
+    --kg-theme-secondary-950: var(--kg-primitive-color-pink-950);
+    --kg-theme-secondary-solid: var(--kg-theme-secondary-600);
+    --kg-theme-secondary-solid-hover: var(--kg-theme-secondary-700);
+    --kg-theme-secondary-solid-active: var(--kg-theme-secondary-800);
+    --kg-theme-secondary-foreground-light: var(--kg-primitive-color-white);
+    --kg-theme-secondary-foreground-dark: var(--kg-primitive-color-slate-950);
   }
 }

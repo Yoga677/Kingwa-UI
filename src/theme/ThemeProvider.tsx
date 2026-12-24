@@ -4,12 +4,12 @@ import type { Theme, ThemeMode } from './types.js'
 export type ThemeProviderProps = ComponentPropsWithRef<'div'> & {
   theme?: Theme
   mode?: ThemeMode
-  /** Base color overrides. Hover, active and soft are derived. */
+  /** Brand colors. Setting primary or secondary switches to the generated custom palette. */
   colors?: {
     primary?: string
-    onPrimary?: string
+    primaryForeground?: string
     secondary?: string
-    onSecondary?: string
+    secondaryForeground?: string
   }
 }
 
@@ -21,15 +21,15 @@ export function ThemeProvider({
   ...props
 }: ThemeProviderProps) {
   const overrides = {
-    '--kg-color-primary': colors?.primary,
-    '--kg-color-on-primary': colors?.onPrimary,
-    '--kg-color-secondary': colors?.secondary,
-    '--kg-color-on-secondary': colors?.onSecondary,
+    '--kg-brand-primary': colors?.primary,
+    '--kg-brand-primary-foreground': colors?.primaryForeground,
+    '--kg-brand-secondary': colors?.secondary,
+    '--kg-brand-secondary-foreground': colors?.secondaryForeground,
   } as CSSProperties
 
   return (
     <div
-      data-kg-theme={theme}
+      data-kg-theme={colors?.primary || colors?.secondary ? 'custom' : theme}
       data-kg-mode={mode}
       style={{ ...overrides, ...style }}
       {...props}
