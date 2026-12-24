@@ -23,7 +23,11 @@ const preview: Preview = {
       <ThemeProvider
         theme={context.globals.theme as string}
         mode={context.globals.mode as ThemeMode}
-        style={{ background: 'var(--kg-color-bg)', padding: '1rem' }}
+        style={{
+          background: 'var(--kg-color-background)',
+          color: 'var(--kg-color-text-primary)',
+          padding: '1rem',
+        }}
       >
         <Story />
       </ThemeProvider>

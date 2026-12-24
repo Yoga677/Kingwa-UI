@@ -1,0 +1,126 @@
+/* Palette generated from --kg-brand-primary / --kg-brand-secondary. */
+@layer kigwa {
+  [data-kg-theme='custom'] {
+    --kg-theme-primary-50: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 95%
+    );
+    --kg-theme-primary-100: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 90%
+    );
+    --kg-theme-primary-200: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 75%
+    );
+    --kg-theme-primary-300: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 55%
+    );
+    --kg-theme-primary-400: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 35%
+    );
+    --kg-theme-primary-500: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      white 15%
+    );
+    --kg-theme-primary-600: var(--kg-brand-primary, var(--kg-primitive-color-blue-600));
+    --kg-theme-primary-700: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      black 15%
+    );
+    --kg-theme-primary-800: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      black 30%
+    );
+    --kg-theme-primary-900: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      black 45%
+    );
+    --kg-theme-primary-950: color-mix(
+      in oklab,
+      var(--kg-brand-primary, var(--kg-primitive-color-blue-600)),
+      black 65%
+    );
+    --kg-theme-primary-solid: var(--kg-theme-primary-600);
+    --kg-theme-primary-solid-hover: var(--kg-theme-primary-700);
+    --kg-theme-primary-solid-active: var(--kg-theme-primary-800);
+    --kg-theme-primary-foreground-light: var(
+      --kg-brand-primary-foreground,
+      var(--kg-primitive-color-white)
+    );
+    --kg-theme-primary-foreground-dark: var(--kg-primitive-color-slate-950);
+    --kg-theme-secondary-50: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 95%
+    );
+    --kg-theme-secondary-100: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 90%
+    );
+    --kg-theme-secondary-200: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 75%
+    );
+    --kg-theme-secondary-300: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 55%
+    );
+    --kg-theme-secondary-400: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 35%
+    );
+    --kg-theme-secondary-500: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      white 15%
+    );
+    --kg-theme-secondary-600: var(
+      --kg-brand-secondary,
+      var(--kg-primitive-color-slate-600)
+    );
+    --kg-theme-secondary-700: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      black 15%
+    );
+    --kg-theme-secondary-800: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      black 30%
+    );
+    --kg-theme-secondary-900: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      black 45%
+    );
+    --kg-theme-secondary-950: color-mix(
+      in oklab,
+      var(--kg-brand-secondary, var(--kg-primitive-color-slate-600)),
+      black 65%
+    );
+    --kg-theme-secondary-solid: var(--kg-theme-secondary-600);
+    --kg-theme-secondary-solid-hover: var(--kg-theme-secondary-700);
+    --kg-theme-secondary-solid-active: var(--kg-theme-secondary-800);
+    --kg-theme-secondary-foreground-light: var(
+      --kg-brand-secondary-foreground,
+      var(--kg-primitive-color-white)
+    );
+    --kg-theme-secondary-foreground-dark: var(--kg-primitive-color-slate-950);
+  }
+}

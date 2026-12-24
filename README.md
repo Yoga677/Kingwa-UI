@@ -32,4 +32,27 @@ With Tailwind v4, declare the layer order first in your CSS:
 @import 'tailwindcss';
 ```
 
+## Theming from CSS
+
+Pick a theme on any element (`default`, `ocean`, `violet`, `emerald`, `rose`):
+
+```html
+<html data-kg-theme="ocean" data-kg-mode="system"></html>
+```
+
+Use your own brand colors:
+
+```html
+<html data-kg-theme="custom"></html>
+```
+
+```css
+:root {
+  --kg-brand-primary: #9a3412;
+  --kg-brand-secondary: #334155;
+}
+```
+
+Pick dark enough colors for white text, or set `--kg-brand-primary-foreground`.
+
 Browser support: Chrome/Edge 123+, Firefox 120+, Safari 17.5+.

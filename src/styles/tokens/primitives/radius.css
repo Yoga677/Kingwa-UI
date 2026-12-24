@@ -1,0 +1,12 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-radius-none: 0;
+    --kg-primitive-radius-xs: 0.125rem;
+    --kg-primitive-radius-sm: 0.25rem;
+    --kg-primitive-radius-md: 0.375rem;
+    --kg-primitive-radius-lg: 0.5rem;
+    --kg-primitive-radius-xl: 0.75rem;
+    --kg-primitive-radius-2xl: 1rem;
+    --kg-primitive-radius-full: 9999px;
+  }
+}

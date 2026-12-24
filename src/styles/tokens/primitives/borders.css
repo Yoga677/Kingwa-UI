@@ -1,0 +1,8 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-border-width-0: 0;
+    --kg-primitive-border-width-1: 1px;
+    --kg-primitive-border-width-2: 2px;
+    --kg-primitive-border-width-4: 4px;
+  }
+}

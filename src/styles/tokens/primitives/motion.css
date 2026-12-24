@@ -1,0 +1,10 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-duration-instant: 0ms;
+    --kg-primitive-duration-fast: 100ms;
+    --kg-primitive-duration-normal: 200ms;
+    --kg-primitive-duration-slow: 300ms;
+    --kg-primitive-easing-linear: linear;
+    --kg-primitive-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  }
+}

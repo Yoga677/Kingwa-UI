@@ -1,0 +1,279 @@
+@layer kigwa {
+  :root,
+  [data-kg-theme],
+  [data-kg-mode] {
+    --kg-color-primary: light-dark(
+      var(--kg-theme-primary-solid),
+      var(--kg-theme-primary-400)
+    );
+    --kg-color-primary-hover: light-dark(
+      var(--kg-theme-primary-solid-hover),
+      var(--kg-theme-primary-300)
+    );
+    --kg-color-primary-active: light-dark(
+      var(--kg-theme-primary-solid-active),
+      var(--kg-theme-primary-200)
+    );
+    --kg-color-primary-subtle: light-dark(
+      var(--kg-theme-primary-50),
+      var(--kg-theme-primary-950)
+    );
+    --kg-color-primary-subtle-hover: light-dark(
+      var(--kg-theme-primary-100),
+      var(--kg-theme-primary-900)
+    );
+    --kg-color-primary-subtle-foreground: light-dark(
+      var(--kg-theme-primary-800),
+      var(--kg-theme-primary-200)
+    );
+    --kg-color-primary-foreground: light-dark(
+      var(--kg-theme-primary-foreground-light),
+      var(--kg-theme-primary-foreground-dark)
+    );
+    --kg-color-primary-hover-foreground: light-dark(
+      var(--kg-theme-primary-foreground-light),
+      var(--kg-theme-primary-foreground-dark)
+    );
+    --kg-color-primary-active-foreground: light-dark(
+      var(--kg-theme-primary-foreground-light),
+      var(--kg-theme-primary-foreground-dark)
+    );
+    --kg-color-secondary: light-dark(
+      var(--kg-theme-secondary-solid),
+      var(--kg-theme-secondary-400)
+    );
+    --kg-color-secondary-hover: light-dark(
+      var(--kg-theme-secondary-solid-hover),
+      var(--kg-theme-secondary-300)
+    );
+    --kg-color-secondary-active: light-dark(
+      var(--kg-theme-secondary-solid-active),
+      var(--kg-theme-secondary-200)
+    );
+    --kg-color-secondary-subtle: light-dark(
+      var(--kg-theme-secondary-50),
+      var(--kg-theme-secondary-950)
+    );
+    --kg-color-secondary-subtle-hover: light-dark(
+      var(--kg-theme-secondary-100),
+      var(--kg-theme-secondary-900)
+    );
+    --kg-color-secondary-subtle-foreground: light-dark(
+      var(--kg-theme-secondary-800),
+      var(--kg-theme-secondary-200)
+    );
+    --kg-color-secondary-foreground: light-dark(
+      var(--kg-theme-secondary-foreground-light),
+      var(--kg-theme-secondary-foreground-dark)
+    );
+    --kg-color-secondary-hover-foreground: light-dark(
+      var(--kg-theme-secondary-foreground-light),
+      var(--kg-theme-secondary-foreground-dark)
+    );
+    --kg-color-secondary-active-foreground: light-dark(
+      var(--kg-theme-secondary-foreground-light),
+      var(--kg-theme-secondary-foreground-dark)
+    );
+    --kg-color-success: light-dark(
+      var(--kg-primitive-color-green-700),
+      var(--kg-primitive-color-green-400)
+    );
+    --kg-color-success-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-success-hover: light-dark(
+      var(--kg-primitive-color-green-800),
+      var(--kg-primitive-color-green-300)
+    );
+    --kg-color-success-hover-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-success-active: light-dark(
+      var(--kg-primitive-color-green-900),
+      var(--kg-primitive-color-green-200)
+    );
+    --kg-color-success-active-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-success-subtle: light-dark(
+      var(--kg-primitive-color-green-50),
+      var(--kg-primitive-color-green-950)
+    );
+    --kg-color-success-subtle-hover: light-dark(
+      var(--kg-primitive-color-green-100),
+      var(--kg-primitive-color-green-900)
+    );
+    --kg-color-success-subtle-foreground: light-dark(
+      var(--kg-primitive-color-green-800),
+      var(--kg-primitive-color-green-200)
+    );
+    --kg-color-warning: light-dark(
+      var(--kg-primitive-color-amber-700),
+      var(--kg-primitive-color-amber-400)
+    );
+    --kg-color-warning-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-warning-hover: light-dark(
+      var(--kg-primitive-color-amber-800),
+      var(--kg-primitive-color-amber-300)
+    );
+    --kg-color-warning-hover-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-warning-active: light-dark(
+      var(--kg-primitive-color-amber-900),
+      var(--kg-primitive-color-amber-200)
+    );
+    --kg-color-warning-active-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-warning-subtle: light-dark(
+      var(--kg-primitive-color-amber-50),
+      var(--kg-primitive-color-amber-950)
+    );
+    --kg-color-warning-subtle-hover: light-dark(
+      var(--kg-primitive-color-amber-100),
+      var(--kg-primitive-color-amber-900)
+    );
+    --kg-color-warning-subtle-foreground: light-dark(
+      var(--kg-primitive-color-amber-800),
+      var(--kg-primitive-color-amber-200)
+    );
+    --kg-color-danger: light-dark(
+      var(--kg-primitive-color-red-600),
+      var(--kg-primitive-color-red-400)
+    );
+    --kg-color-danger-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-danger-hover: light-dark(
+      var(--kg-primitive-color-red-700),
+      var(--kg-primitive-color-red-300)
+    );
+    --kg-color-danger-hover-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-danger-active: light-dark(
+      var(--kg-primitive-color-red-800),
+      var(--kg-primitive-color-red-200)
+    );
+    --kg-color-danger-active-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-danger-subtle: light-dark(
+      var(--kg-primitive-color-red-50),
+      var(--kg-primitive-color-red-950)
+    );
+    --kg-color-danger-subtle-hover: light-dark(
+      var(--kg-primitive-color-red-100),
+      var(--kg-primitive-color-red-900)
+    );
+    --kg-color-danger-subtle-foreground: light-dark(
+      var(--kg-primitive-color-red-800),
+      var(--kg-primitive-color-red-200)
+    );
+    --kg-color-info: light-dark(
+      var(--kg-primitive-color-blue-600),
+      var(--kg-primitive-color-blue-400)
+    );
+    --kg-color-info-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-info-hover: light-dark(
+      var(--kg-primitive-color-blue-700),
+      var(--kg-primitive-color-blue-300)
+    );
+    --kg-color-info-hover-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-info-active: light-dark(
+      var(--kg-primitive-color-blue-800),
+      var(--kg-primitive-color-blue-200)
+    );
+    --kg-color-info-active-foreground: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-info-subtle: light-dark(
+      var(--kg-primitive-color-blue-50),
+      var(--kg-primitive-color-blue-950)
+    );
+    --kg-color-info-subtle-hover: light-dark(
+      var(--kg-primitive-color-blue-100),
+      var(--kg-primitive-color-blue-900)
+    );
+    --kg-color-info-subtle-foreground: light-dark(
+      var(--kg-primitive-color-blue-800),
+      var(--kg-primitive-color-blue-200)
+    );
+    --kg-color-text-primary: light-dark(
+      var(--kg-primitive-color-slate-950),
+      var(--kg-primitive-color-slate-50)
+    );
+    --kg-color-text-secondary: light-dark(
+      var(--kg-primitive-color-slate-700),
+      var(--kg-primitive-color-slate-300)
+    );
+    --kg-color-text-muted: light-dark(
+      var(--kg-primitive-color-slate-600),
+      var(--kg-primitive-color-slate-400)
+    );
+    --kg-color-text-disabled: light-dark(
+      var(--kg-primitive-color-slate-400),
+      var(--kg-primitive-color-slate-600)
+    );
+    --kg-color-background: light-dark(
+      var(--kg-primitive-color-slate-50),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-background-subtle: light-dark(
+      var(--kg-primitive-color-slate-100),
+      var(--kg-primitive-color-slate-900)
+    );
+    --kg-color-surface: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-900)
+    );
+    --kg-color-surface-raised: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-800)
+    );
+    --kg-color-surface-sunken: light-dark(
+      var(--kg-primitive-color-slate-100),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-border: light-dark(
+      var(--kg-primitive-color-slate-300),
+      var(--kg-primitive-color-slate-700)
+    );
+    --kg-color-border-subtle: light-dark(
+      var(--kg-primitive-color-slate-200),
+      var(--kg-primitive-color-slate-800)
+    );
+    --kg-color-border-strong: light-dark(
+      var(--kg-primitive-color-slate-500),
+      var(--kg-primitive-color-slate-500)
+    );
+    --kg-color-text-inverse: light-dark(
+      var(--kg-primitive-color-white),
+      var(--kg-primitive-color-slate-950)
+    );
+    --kg-color-overlay: light-dark(rgb(15 23 42 / 0.48), rgb(0 0 0 / 0.64));
+    --kg-color-focus-ring: light-dark(
+      var(--kg-theme-primary-solid),
+      var(--kg-theme-primary-400)
+    );
+  }
+}

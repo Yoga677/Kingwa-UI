@@ -1,0 +1,22 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-font-family-sans:
+      Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --kg-primitive-font-family-mono:
+      'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+    --kg-primitive-font-size-xs: 0.75rem;
+    --kg-primitive-font-size-sm: 0.875rem;
+    --kg-primitive-font-size-md: 1rem;
+    --kg-primitive-font-size-lg: 1.125rem;
+    --kg-primitive-font-size-xl: 1.25rem;
+    --kg-primitive-font-size-2xl: 1.5rem;
+    --kg-primitive-font-size-3xl: 1.875rem;
+    --kg-primitive-font-weight-regular: 400;
+    --kg-primitive-font-weight-medium: 500;
+    --kg-primitive-font-weight-semibold: 600;
+    --kg-primitive-font-weight-bold: 700;
+    --kg-primitive-line-height-tight: 1.25;
+    --kg-primitive-line-height-normal: 1.5;
+    --kg-primitive-line-height-relaxed: 1.625;
+  }
+}

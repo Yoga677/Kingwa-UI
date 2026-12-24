@@ -1,0 +1,15 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-space-0: 0;
+    --kg-primitive-space-1: 0.25rem;
+    --kg-primitive-space-2: 0.5rem;
+    --kg-primitive-space-3: 0.75rem;
+    --kg-primitive-space-4: 1rem;
+    --kg-primitive-space-5: 1.25rem;
+    --kg-primitive-space-6: 1.5rem;
+    --kg-primitive-space-8: 2rem;
+    --kg-primitive-space-10: 2.5rem;
+    --kg-primitive-space-12: 3rem;
+    --kg-primitive-space-16: 4rem;
+  }
+}

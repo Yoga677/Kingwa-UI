@@ -1,0 +1,46 @@
+@layer kigwa {
+  :root {
+    --kg-font-family: var(--kg-primitive-font-family-sans);
+    --kg-font-weight-control: var(--kg-primitive-font-weight-medium);
+    --kg-font-size-xs: var(--kg-primitive-font-size-xs);
+    --kg-font-size-sm: var(--kg-primitive-font-size-sm);
+    --kg-font-size-md: var(--kg-primitive-font-size-md);
+    --kg-font-size-lg: var(--kg-primitive-font-size-lg);
+    --kg-control-height-xs: var(--kg-primitive-size-control-xs);
+    --kg-control-height-sm: var(--kg-primitive-size-control-sm);
+    --kg-control-height-md: var(--kg-primitive-size-control-md);
+    --kg-control-height-lg: var(--kg-primitive-size-control-lg);
+    --kg-space-1: var(--kg-primitive-space-1);
+    --kg-space-2: var(--kg-primitive-space-2);
+    --kg-space-3: var(--kg-primitive-space-3);
+    --kg-space-4: var(--kg-primitive-space-4);
+    --kg-space-6: var(--kg-primitive-space-6);
+    --kg-space-8: var(--kg-primitive-space-8);
+    --kg-radius-sm: var(--kg-primitive-radius-sm);
+    --kg-radius-md: var(--kg-primitive-radius-md);
+    --kg-radius-lg: var(--kg-primitive-radius-lg);
+    --kg-radius-full: var(--kg-primitive-radius-full);
+    --kg-border-width: var(--kg-primitive-border-width-1);
+    --kg-shadow-sm: var(--kg-primitive-shadow-sm);
+    --kg-shadow-md: var(--kg-primitive-shadow-md);
+    --kg-shadow-lg: var(--kg-primitive-shadow-lg);
+    --kg-z-dropdown: var(--kg-primitive-z-index-dropdown);
+    --kg-z-sticky: var(--kg-primitive-z-index-sticky);
+    --kg-z-overlay: var(--kg-primitive-z-index-overlay);
+    --kg-z-modal: var(--kg-primitive-z-index-modal);
+    --kg-z-popover: var(--kg-primitive-z-index-popover);
+    --kg-z-tooltip: var(--kg-primitive-z-index-tooltip);
+    --kg-z-toast: var(--kg-primitive-z-index-toast);
+    --kg-duration-fast: var(--kg-primitive-duration-fast);
+    --kg-duration-normal: var(--kg-primitive-duration-normal);
+    --kg-easing: var(--kg-primitive-easing-standard);
+  }
+}
+@layer kigwa {
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --kg-duration-fast: 0ms;
+      --kg-duration-normal: 0ms;
+    }
+  }
+}

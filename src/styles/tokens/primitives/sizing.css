@@ -1,0 +1,14 @@
+@layer kigwa {
+  :root {
+    --kg-primitive-size-icon-xs: 0.75rem;
+    --kg-primitive-size-icon-sm: 1rem;
+    --kg-primitive-size-icon-md: 1.25rem;
+    --kg-primitive-size-icon-lg: 1.5rem;
+    --kg-primitive-size-icon-xl: 2rem;
+    --kg-primitive-size-control-xs: 1.75rem;
+    --kg-primitive-size-control-sm: 2rem;
+    --kg-primitive-size-control-md: 2.25rem;
+    --kg-primitive-size-control-lg: 2.5rem;
+    --kg-primitive-size-control-xl: 3rem;
+  }
+}
