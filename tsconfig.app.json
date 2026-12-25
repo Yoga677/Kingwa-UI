@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "paths": { "kigwa-ui": ["./src/index.ts"] },
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
     "target": "es2023",
     "lib": ["ES2023", "DOM"],
@@ -22,5 +23,6 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", ".storybook"]
+  "include": ["src", ".storybook", "docs"],
+  "exclude": ["docs/vite.config.ts"]
 }
