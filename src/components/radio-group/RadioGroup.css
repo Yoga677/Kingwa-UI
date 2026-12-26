@@ -1,0 +1,13 @@
+@layer kigwa {
+  .kg-radio-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--kg-space-2);
+  }
+  .kg-radio-group--horizontal {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--kg-space-4);
+  }
+}

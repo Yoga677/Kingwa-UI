@@ -1,0 +1,12 @@
+@layer kigwa {
+  .kg-textarea {
+    flex-direction: column;
+    align-items: stretch;
+    padding-block: var(--kg-space-2);
+  }
+  .kg-textarea__count {
+    align-self: flex-end;
+    font-size: var(--kg-font-size-xs);
+    color: var(--kg-color-text-muted);
+  }
+}

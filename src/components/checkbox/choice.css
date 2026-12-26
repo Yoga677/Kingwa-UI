@@ -1,0 +1,45 @@
+/* Shared by Checkbox, Radio and Switch */
+@layer kigwa {
+  .kg-choice {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: var(--kg-space-2);
+    font-family: var(--kg-font-family);
+    font-size: var(--kg-font-size-sm);
+    color: var(--kg-color-text-primary);
+    cursor: pointer;
+  }
+  .kg-choice:has(:disabled) {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .kg-choice--start {
+    flex-direction: row-reverse;
+  }
+  .kg-choice > input {
+    flex: none;
+    width: 1.125rem;
+    height: 1.125rem;
+    margin: 0.0625rem 0 0;
+    accent-color: var(--kg-c);
+    cursor: inherit;
+  }
+  .kg-choice > input[aria-invalid='true'] {
+    outline: 1px solid var(--kg-color-danger);
+  }
+  .kg-choice--sm > input {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+  .kg-choice--lg > input {
+    width: 1.375rem;
+    height: 1.375rem;
+  }
+  .kg-choice__text {
+    display: grid;
+  }
+  .kg-choice__description {
+    font-size: var(--kg-font-size-xs);
+    color: var(--kg-color-text-muted);
+  }
+}

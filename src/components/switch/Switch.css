@@ -1,0 +1,35 @@
+@layer kigwa {
+  .kg-choice > input.kg-switch {
+    --kg-switch-height: 1.25rem;
+    appearance: none;
+    position: relative;
+    width: calc(var(--kg-switch-height) * 1.8);
+    height: var(--kg-switch-height);
+    border-radius: var(--kg-radius-full);
+    background: var(--kg-color-border-strong);
+    transition: background-color var(--kg-duration-fast);
+  }
+  .kg-choice--sm > input.kg-switch {
+    --kg-switch-height: 1rem;
+  }
+  .kg-choice--lg > input.kg-switch {
+    --kg-switch-height: 1.5rem;
+  }
+  input.kg-switch::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: calc(var(--kg-switch-height) - 4px);
+    height: calc(var(--kg-switch-height) - 4px);
+    border-radius: 50%;
+    background: var(--kg-color-surface);
+    transition: translate var(--kg-duration-fast);
+  }
+  .kg-choice > input.kg-switch:checked {
+    background: var(--kg-c);
+  }
+  input.kg-switch:checked::before {
+    translate: calc(var(--kg-switch-height) * 0.8) 0;
+  }
+}

@@ -22,6 +22,20 @@ export const componentLinks = [
   },
   { title: 'Badge', path: '/components/badge', description: 'Counts and status' },
   { title: 'Avatar', path: '/components/avatar', description: 'People and initials' },
+  {
+    title: 'FormField',
+    path: '/components/form-field',
+    description: 'Labels and errors',
+  },
+  { title: 'Input', path: '/components/input', description: 'Text input' },
+  { title: 'Textarea', path: '/components/textarea', description: 'Multi-line input' },
+  { title: 'Checkbox', path: '/components/checkbox', description: 'Multiple selection' },
+  {
+    title: 'RadioGroup',
+    path: '/components/radio-group',
+    description: 'Single selection',
+  },
+  { title: 'Switch', path: '/components/switch', description: 'Instant settings' },
 ]
 
 export const guideLinks = [

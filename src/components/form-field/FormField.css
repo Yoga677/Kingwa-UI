@@ -1,0 +1,87 @@
+@layer kigwa {
+  .kg-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kg-space-1);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: var(--kg-font-family);
+    color: var(--kg-color-text-primary);
+  }
+  .kg-field__label {
+    padding: 0;
+    font-size: var(--kg-font-size-sm);
+    font-weight: var(--kg-font-weight-control);
+  }
+  .kg-field__message {
+    font-size: var(--kg-font-size-xs);
+    color: var(--kg-color-text-muted);
+  }
+  .kg-field__error {
+    color: var(--kg-color-danger);
+  }
+
+  /* Shared look of text controls */
+  .kg-control {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--kg-space-2);
+    box-sizing: border-box;
+    min-height: var(--kg-control-height-md);
+    padding: 0 var(--kg-space-3);
+    border: var(--kg-border-width) solid var(--kg-color-border-strong);
+    border-radius: var(--kg-radius-md);
+    background: var(--kg-color-surface);
+    color: var(--kg-color-text-primary);
+    font-family: var(--kg-font-family);
+    font-size: var(--kg-font-size-sm);
+  }
+  .kg-control:focus-within {
+    outline: 2px solid var(--kg-color-focus-ring);
+    outline-offset: 1px;
+  }
+  .kg-control:has([aria-invalid='true']) {
+    border-color: var(--kg-color-danger);
+  }
+  .kg-control:has(:disabled) {
+    opacity: 0.5;
+  }
+  .kg-control--sm {
+    min-height: var(--kg-control-height-sm);
+  }
+  .kg-control--lg {
+    min-height: var(--kg-control-height-lg);
+    font-size: var(--kg-font-size-md);
+  }
+  .kg-control--filled {
+    background: var(--kg-color-background-subtle);
+    border-color: transparent;
+  }
+  .kg-control--underline {
+    border-width: 0 0 var(--kg-border-width);
+    border-radius: 0;
+    background: transparent;
+  }
+  .kg-control--full {
+    display: flex;
+    width: 100%;
+  }
+  .kg-control > input,
+  .kg-control > textarea {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+  }
+  .kg-control__button {
+    border: 0;
+    background: none;
+    color: var(--kg-color-text-muted);
+    font: inherit;
+    cursor: pointer;
+  }
+}
