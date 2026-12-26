@@ -10,26 +10,18 @@ export const componentLinks = [
     path: '/components/button',
     description: 'Actions and interactions',
   },
-  // {
-  //   title: 'Input',
-  //   path: '/components/input',
-  //   description: 'Text input fields',
-  // },
-  // {
-  //   title: 'Textarea',
-  //   path: '/components/textarea',
-  //   description: 'Multi-line text input',
-  // },
-  // {
-  //   title: 'Checkbox',
-  //   path: '/components/checkbox',
-  //   description: 'Selection controls',
-  // },
-  // {
-  //   title: 'RadioGroup',
-  //   path: '/components/radio-group',
-  //   description: 'Single-selection controls',
-  // },
+  {
+    title: 'IconButton',
+    path: '/components/icon-button',
+    description: 'Icon-only actions',
+  },
+  {
+    title: 'ButtonGroup',
+    path: '/components/button-group',
+    description: 'Grouped actions',
+  },
+  { title: 'Badge', path: '/components/badge', description: 'Counts and status' },
+  { title: 'Avatar', path: '/components/avatar', description: 'People and initials' },
 ]
 
 export const guideLinks = [
