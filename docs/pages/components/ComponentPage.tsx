@@ -7,6 +7,12 @@ import { getComponentDoc } from '../../docs/componentRegistry'
 import type { ComponentDoc } from '../../docs/types'
 import './component-page.css'
 
+interface Heading {
+  id: string
+  title: string
+  children?: Heading[]
+}
+
 const toId = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 
 export function ComponentPage() {
@@ -32,32 +38,54 @@ function ComponentContent({ component }: { component: ComponentDoc }) {
   const [section, setSection] = useState<'examples' | 'props'>('examples')
   const [active, setActive] = useState('')
 
-  const headings =
+  const headings: Heading[] =
     section === 'examples'
       ? [
-          ...component.examples.map(({ title }) => ({ id: toId(title), title })),
+          ...component.examples.map(({ title, children }) => ({
+            id: toId(title),
+            title,
+            children: children?.map((child) => ({
+              id: toId(`${title} ${child.title}`),
+              title: child.title,
+            })),
+          })),
           { id: 'accessibility', title: 'Accessibility' },
           { id: 'usage', title: 'Usage guidelines' },
         ]
       : [
-          { id: 'props', title: 'Props' },
-          ...component.props.map(({ name }) => ({
-            id: `prop-${toId(name)}`,
-            title: name,
-          })),
+          {
+            id: 'props',
+            title: 'Props',
+            children: component.props.map(({ name }) => ({
+              id: `prop-${toId(name)}`,
+              title: name,
+            })),
+          },
         ]
 
-  // Highlight the heading currently near the top of the screen.
+  // The current item is the last heading that has scrolled past the top bar.
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries.find((entry) => entry.isIntersecting)
-        if (visible) setActive(visible.target.id)
-      },
-      { rootMargin: '-80px 0px -60% 0px' },
-    )
-    document.querySelectorAll('.cp-anchor').forEach((el) => observer.observe(el))
-    return () => observer.disconnect()
+    function update() {
+      const anchors = [...document.querySelectorAll('.cp-anchor')]
+      const atBottom =
+        window.scrollY > 0 &&
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2
+      // Short last sections never reach the top, so prefer the clicked one there.
+      const current = atBottom
+        ? (anchors.find((el) => `#${el.id}` === window.location.hash) ?? anchors.at(-1))
+        : (anchors.filter((el) => el.getBoundingClientRect().top <= 120).at(-1) ??
+          anchors[0])
+      setActive(current?.id ?? '')
+    }
+
+    const frame = requestAnimationFrame(update)
+    window.addEventListener('scroll', update, { passive: true })
+    window.addEventListener('hashchange', update)
+    return () => {
+      cancelAnimationFrame(frame)
+      window.removeEventListener('scroll', update)
+      window.removeEventListener('hashchange', update)
+    }
   }, [section])
 
   return (
@@ -87,8 +115,19 @@ function ComponentContent({ component }: { component: ComponentDoc }) {
         {section === 'examples' ? (
           <>
             {component.examples.map((example) => (
-              <div className="cp-anchor" id={toId(example.title)} key={example.title}>
-                <ExampleSection example={example} />
+              <div className="cp-group" key={example.title}>
+                <div className="cp-anchor" id={toId(example.title)}>
+                  <ExampleSection example={example} />
+                </div>
+                {example.children?.map((child) => (
+                  <div
+                    className="cp-anchor"
+                    id={toId(`${example.title} ${child.title}`)}
+                    key={child.title}
+                  >
+                    <ExampleSection example={child} />
+                  </div>
+                ))}
               </div>
             ))}
             <div className="cp-anchor" id="accessibility">
@@ -132,16 +171,26 @@ function ComponentContent({ component }: { component: ComponentDoc }) {
 
       <nav className="cp-toc" aria-label="On this page">
         <strong>On this page</strong>
-        {headings.map(({ id, title }) => (
-          <a
-            key={id}
-            href={`#${id}`}
-            aria-current={active === id ? 'location' : undefined}
-          >
-            {title}
-          </a>
-        ))}
+        <TocList items={headings} active={active} />
       </nav>
     </div>
+  )
+}
+
+function TocList({ items, active }: { items: Heading[]; active: string }) {
+  return (
+    <ul>
+      {items.map(({ id, title, children }) => (
+        <li
+          key={id}
+          data-open={children?.some((child) => child.id === active) || undefined}
+        >
+          <a href={`#${id}`} aria-current={active === id ? 'location' : undefined}>
+            {title}
+          </a>
+          {children && <TocList items={children} active={active} />}
+        </li>
+      ))}
+    </ul>
   )
 }

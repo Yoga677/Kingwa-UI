@@ -1,6 +1,39 @@
-import { Button } from 'kigwa-ui'
+import { Button, type ButtonProps } from 'kigwa-ui'
 
-import type { ComponentDoc } from '../types'
+import type { ComponentDoc, ComponentExample } from '../types'
+
+const row = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12 } as const
+
+const variants = [
+  ['primary', 'Primary', 'The most important action on a screen.'],
+  ['secondary', 'Secondary', 'An alternative action with a solid fill.'],
+  ['outline', 'Outline', 'A lower-emphasis action with a border.'],
+  ['ghost', 'Ghost', 'A minimal action for toolbars and menus.'],
+  ['soft', 'Soft', 'A tinted background with medium emphasis.'],
+  ['danger', 'Danger', 'A destructive action such as delete.'],
+  ['link', 'Link', 'Looks like a link, behaves like a button.'],
+] as const
+
+const sizes = [
+  ['xs', 'Extra Small'],
+  ['sm', 'Small'],
+  ['md', 'Medium'],
+  ['lg', 'Large'],
+] as const
+
+function example(
+  title: string,
+  props: ButtonProps,
+  attributes: string,
+  description?: string,
+): ComponentExample {
+  return {
+    title,
+    description,
+    code: `<Button ${attributes}>${title}</Button>`,
+    render: () => <Button {...props}>{title}</Button>,
+  }
+}
 
 export const buttonDoc: ComponentDoc = {
   slug: 'button',
@@ -13,42 +46,36 @@ export const buttonDoc: ComponentDoc = {
     {
       title: 'Variants',
       description: 'Choose from seven visual styles to communicate different actions.',
-      code: `<Button variant="primary">Primary</Button>
-<Button variant="secondary">Secondary</Button>
-<Button variant="outline">Outline</Button>
-<Button variant="ghost">Ghost</Button>
-<Button variant="soft">Soft</Button>
-<Button variant="danger">Danger</Button>
-<Button variant="link">Link</Button>`,
+      code: variants
+        .map(([v, label]) => `<Button variant="${v}">${label}</Button>`)
+        .join('\n'),
       render: () => (
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
-          <Button variant="primary">Primary</Button>
-          <Button variant="secondary">Secondary</Button>
-          <Button variant="outline">Outline</Button>
-          <Button variant="ghost">Ghost</Button>
-          <Button variant="soft">Soft</Button>
-          <Button variant="danger">Danger</Button>
-          <Button variant="link">Link</Button>
+        <div style={row}>
+          {variants.map(([v, label]) => (
+            <Button key={v} variant={v}>
+              {label}
+            </Button>
+          ))}
         </div>
+      ),
+      children: variants.map(([v, label, text]) =>
+        example(label, { variant: v }, `variant="${v}"`, text),
       ),
     },
     {
       title: 'Sizes',
       description: 'Four sizes are available for different interface contexts.',
-      code: `<Button size="xs">Extra Small</Button>
-<Button size="sm">Small</Button>
-<Button size="md">Medium</Button>
-<Button size="lg">Large</Button>`,
+      code: sizes.map(([s, label]) => `<Button size="${s}">${label}</Button>`).join('\n'),
       render: () => (
-        <div
-          style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '12px' }}
-        >
-          <Button size="xs">Extra Small</Button>
-          <Button size="sm">Small</Button>
-          <Button size="md">Medium</Button>
-          <Button size="lg">Large</Button>
+        <div style={row}>
+          {sizes.map(([s, label]) => (
+            <Button key={s} size={s}>
+              {label}
+            </Button>
+          ))}
         </div>
       ),
+      children: sizes.map(([s, label]) => example(label, { size: s }, `size="${s}"`)),
     },
     {
       title: 'Disabled',
@@ -100,11 +127,7 @@ export const buttonDoc: ComponentDoc = {
       type: 'string',
       description: 'Adds custom CSS classes to the button.',
     },
-    {
-      name: 'children',
-      type: 'ReactNode',
-      description: 'Content displayed inside the button.',
-    },
+    { name: 'children', type: 'ReactNode', description: 'Content inside the button.' },
   ],
 
   accessibility: [

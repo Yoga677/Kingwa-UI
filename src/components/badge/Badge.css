@@ -1,0 +1,84 @@
+@layer kigwa {
+  .kg-badge-root {
+    position: relative;
+    display: inline-flex;
+    vertical-align: middle;
+  }
+  .kg-badge {
+    --kg-badge-size: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--kg-space-1);
+    box-sizing: border-box;
+    min-width: var(--kg-badge-size);
+    height: var(--kg-badge-size);
+    padding: 0 0.375rem;
+    border: var(--kg-border-width) solid transparent;
+    border-radius: var(--kg-radius-full);
+    font-family: var(--kg-font-family);
+    font-size: var(--kg-font-size-xs);
+    font-weight: var(--kg-font-weight-control);
+    white-space: nowrap;
+  }
+  .kg-badge > svg {
+    width: 0.75rem;
+    height: 0.75rem;
+  }
+  .kg-badge--sm {
+    --kg-badge-size: 1rem;
+    font-size: 0.625rem;
+  }
+  .kg-badge--lg {
+    --kg-badge-size: 1.5rem;
+    font-size: var(--kg-font-size-sm);
+  }
+  .kg-badge--solid {
+    background: var(--kg-c);
+    color: var(--kg-c-fg);
+  }
+  .kg-badge--soft {
+    background: var(--kg-c-subtle);
+    color: var(--kg-c-subtle-fg);
+  }
+  .kg-badge--outline {
+    background: var(--kg-color-surface);
+    border-color: var(--kg-c);
+    color: var(--kg-c);
+  }
+  .kg-badge--dot {
+    --kg-badge-size: 0.5rem;
+    padding: 0;
+  }
+  .kg-badge--ring {
+    box-shadow: 0 0 0 2px var(--kg-color-surface);
+  }
+  .kg-badge-root > .kg-badge {
+    position: absolute;
+    z-index: 1;
+    --kg-badge-inset: 0%;
+  }
+  .kg-badge-root > .kg-badge--circular {
+    --kg-badge-inset: 14%;
+  }
+  .kg-badge-root > .kg-badge--top-end {
+    top: var(--kg-badge-inset);
+    right: var(--kg-badge-inset);
+    transform: translate(50%, -50%);
+  }
+  .kg-badge-root > .kg-badge--top-start {
+    top: var(--kg-badge-inset);
+    left: var(--kg-badge-inset);
+    transform: translate(-50%, -50%);
+  }
+  .kg-badge-root > .kg-badge--bottom-end {
+    bottom: var(--kg-badge-inset);
+    right: var(--kg-badge-inset);
+    transform: translate(50%, 50%);
+  }
+  .kg-badge-root > .kg-badge--bottom-start {
+    bottom: var(--kg-badge-inset);
+    left: var(--kg-badge-inset);
+    transform: translate(-50%, 50%);
+  }
+}

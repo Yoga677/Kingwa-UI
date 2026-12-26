@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react'
 
 export interface ComponentExample {
+  /** Sub-examples, shown nested under this one in "On this page". */
+  children?: ComponentExample[]
   title: string
   description?: string
   code: string

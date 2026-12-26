@@ -1,0 +1,45 @@
+/* color="..." on a component sets these local variables. */
+@layer kigwa {
+  .kg-color-primary {
+    --kg-c: var(--kg-color-primary);
+    --kg-c-fg: var(--kg-color-primary-foreground);
+    --kg-c-subtle: var(--kg-color-primary-subtle);
+    --kg-c-subtle-fg: var(--kg-color-primary-subtle-foreground);
+  }
+  .kg-color-secondary {
+    --kg-c: var(--kg-color-secondary);
+    --kg-c-fg: var(--kg-color-secondary-foreground);
+    --kg-c-subtle: var(--kg-color-secondary-subtle);
+    --kg-c-subtle-fg: var(--kg-color-secondary-subtle-foreground);
+  }
+  .kg-color-success {
+    --kg-c: var(--kg-color-success);
+    --kg-c-fg: var(--kg-color-success-foreground);
+    --kg-c-subtle: var(--kg-color-success-subtle);
+    --kg-c-subtle-fg: var(--kg-color-success-subtle-foreground);
+  }
+  .kg-color-warning {
+    --kg-c: var(--kg-color-warning);
+    --kg-c-fg: var(--kg-color-warning-foreground);
+    --kg-c-subtle: var(--kg-color-warning-subtle);
+    --kg-c-subtle-fg: var(--kg-color-warning-subtle-foreground);
+  }
+  .kg-color-danger {
+    --kg-c: var(--kg-color-danger);
+    --kg-c-fg: var(--kg-color-danger-foreground);
+    --kg-c-subtle: var(--kg-color-danger-subtle);
+    --kg-c-subtle-fg: var(--kg-color-danger-subtle-foreground);
+  }
+  .kg-color-info {
+    --kg-c: var(--kg-color-info);
+    --kg-c-fg: var(--kg-color-info-foreground);
+    --kg-c-subtle: var(--kg-color-info-subtle);
+    --kg-c-subtle-fg: var(--kg-color-info-subtle-foreground);
+  }
+  .kg-color-neutral {
+    --kg-c: var(--kg-color-text-secondary);
+    --kg-c-fg: var(--kg-color-background);
+    --kg-c-subtle: var(--kg-color-background-subtle);
+    --kg-c-subtle-fg: var(--kg-color-text-primary);
+  }
+}

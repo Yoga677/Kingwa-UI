@@ -1,0 +1,45 @@
+@layer kigwa {
+  .kg-button.kg-icon-button {
+    flex: none;
+    width: var(--kg-control-height-md);
+    height: var(--kg-control-height-md);
+    padding: 0;
+  }
+  .kg-button.kg-icon-button.kg-button--xs {
+    width: var(--kg-control-height-xs);
+    height: var(--kg-control-height-xs);
+  }
+  .kg-button.kg-icon-button.kg-button--sm {
+    width: var(--kg-control-height-sm);
+    height: var(--kg-control-height-sm);
+  }
+  .kg-button.kg-icon-button.kg-button--lg {
+    width: var(--kg-control-height-lg);
+    height: var(--kg-control-height-lg);
+  }
+  .kg-button.kg-icon-button--circle {
+    border-radius: var(--kg-radius-full);
+  }
+  .kg-icon-button[aria-pressed='true'] {
+    box-shadow: inset 0 0 0 2px var(--kg-color-primary);
+  }
+  .kg-icon-button--edge-start {
+    margin-inline-start: calc(-1 * var(--kg-space-2));
+  }
+  .kg-icon-button--edge-end {
+    margin-inline-end: calc(-1 * var(--kg-space-2));
+  }
+  .kg-spinner {
+    width: 1em;
+    height: 1em;
+    border: 2px solid currentcolor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: kg-spin 0.6s linear infinite;
+  }
+  @keyframes kg-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
